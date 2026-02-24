@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Prabhakaran M</title>
+    <link rel="stylesheet" href="style.css" />
+    <link type="module" href="script.js" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter&family=Roboto&family=Open+Sans&display=swap"rel="stylesheet"/>
+
+
+</head>
+<body>
+    <header>
+    <div id="top">
+        <a href=""><img id="profile_img" src="./assets/profile_pic.png"></a>
+        <button class="search_btn" type="submit">
+
+            <img class="search_logo" src="data:image/svg+xml;base64,
+            PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0P
+            SIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImN1cnJlbnRDb2xvci
+            Igc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0i
+            cm91bmQiIGNsYXNzPSJsdWNpZGUgbHVjaWRlLXNlYXJjaC1pY29uIGx1Y2lkZS1zZWFyY2giPjxwYX
+            RoIGQ9Im0yMSAyMS00LjM0LTQuMzQiLz48Y2lyY2xlIGN4PSIxMSIgY3k9IjExIiByPSI4Ii8+PC9zdmc+">
+            <input class="search_input" type="text" placeholder="Search..." />
+        </button>
+        <nav class="nav_list">
+            <ul class="ul_list">
+                <!-- <li> <a href="">HOME</a></li> -->
+                <li> <a href="">PORTFOLIO</a></li>
+                <li> <a href="">ABOUT</a></li>
+                <li> <a href="">CONTACT</a></li>
+            </ul>
+        </nav>
+    </div>
+    </header>
+    
+    <section class="slider">
+        <div class="slider-container">
+            <!--<div class="second_div">
+                <button class="bt one">Button1</button>
+                <button class="bt two">Button2</button>
+                <button class="bt three">Button3</button>
+                <div class="sdc">
+                <p class="for_one">this text for buttton1</p>
+                <p class="for_two">this text for buttton2</p>
+                <p class="for_three">this text for buttton3</p>
+                </div>
+            </div>-->
+                <div class="slide active">
+                    <img src="assets/slider1.png" alt="slide 1">
+                    <div class="slide-content">
+                        <h2>Welcome to My PortFolio</h2>
+                        <p>Creative Web developer and Designer</p>
+                    </div>
+                </div>
+
+                <div class="slide">
+                    <img src="assets/slider2.png" alt="slide 2"></img>
+                    <div class="slide-content">
+                        <h2>Innovative Solutions</h2>
+                        <p>Turning Ideas into Reality</p>
+                    </div>
+                </div>
+
+                <div class="slide">
+                    <img src="assets/slider3.png" alt="slide 3"></img>
+                    <div class="slide-content">
+                        <h3>Lets Work Together</h3>
+                        <p>Turning Ideas into Reality</p>
+                    </div>
+                </div>
+                
+                <button class="slider-btn prev" onclick="changeSlide(-1)">&#10094;</button>
+                <button class="slider-btn next" onclick="changeSlide(1)">&#10095;</button>
+            <div class="slider-dots">
+                <span class="dot active" onclick="currentSlide(1)"></span>
+                <span class="dot" onclick="currentSlide(2)"></span>
+                <span class="dot" onclick="currentSlide(3)"></span>
+            </div>
+        </div>
+    </section>
+
+
+
+    <div class="container">
+        <div class="grid_item item1">
+            <img class="css" src="./assets/css_logo.png" alt="css_logo">
+            <div class="item-text1">
+                <p>CSS basic, Selectors & Combinator, Box Model,
+                    Positioning & Layout, Flexbox & Grid, Media Queries
+                    
+                </p>
+            </div>
+        </div>
+        <div class="grid_item item2">
+            <img class="html"  src="./assets/html_logo.png" alt="html_logo">
+            <div class="item-text2">
+                <p>HTML Structure, Elements, Attributes, Forms, Media, 
+                    Semantic Tags,  Media & Embeds, Forms & Inputs, ists & Tables
+                    HTML + CSS Integration.
+                </p>
+            </div>
+        </div>
+
+        <div class="grid_item item3">
+            <img class="js" src="./assets/js_logo.png" alt="js_logo">
+                <div class="item-text3">
+                    <p>
+                    Variables & Data Types, Control Structures, Functions,
+                    Objects & Arrays,  Closures,  Error Handling, ES6+ Features.
+                    </p>
+                </div>
+        </div>
+
+        <div class="grid_item item4">
+            <img class="wireframe" src="./assets/balsamiq.png" alt="wireframe_logo">
+            <div class="item-text4">
+                <p>
+                    Wireframing, Prototyping, User Testing, Usability Testing
+                    Designing website or app layouts, Planning user flows and navigation.
+                </p>
+            </div>
+            <div class="link-div4">
+                <button class="link-button4">
+                    <h3>
+                        <a href="https://balsamiq.cloud/sn369s9/pwlac1f/r6BDF?f=
+                        N4IgUiBcAMA0IDkpxAYWfAMhkAhKAjPAFqHwDSUA2gLoC+QA">
+                        balsamiq-project</a>
+                    </h3>
+                </button>
+            </div>
+        </div>
+
+        <div class="grid_item item5">
+            <img class="figma" src="./assets/figma.png" alt="figma_logo">
+            <div class="item-text5">
+                <p>
+                    Figma, Wireframing, Prototyping, User Testing, Usability Testing,
+                    Designing website or app layouts, Frames, 
+                    Layers & Groups, Plugins & Widgets.
+                </p>
+            </div>
+                <div class="link-div5">
+                    <button class="link-button5">
+                        <h3><a href="https://www.figma.com/proto/blUYOAbirkMqg3SoHWLTHQ/Untitled--Copy-?node-id=3-2&p=f&t=
+                        oxhOjG4sb0Sy6tKW-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point
+                        -node-id=3%3A2&show-proto-sidebar=1" target="" class="figma-link">figma-project</a></h3>
+                    </button>
+                </div>
+        </div>
+
+        <div class="grid_item item6">
+            <img class="wordpress" src="./assets/WordPress.png" alt="wordpress_logo">
+            <div class="item-text6">
+                <p>
+                    WordPress Structure, Customization, Theme Customization, 
+                    Plugin Development, Themes,  Plugins, Ustomization & Development
+                </p>
+            </div>
+            <div class="link-div">
+                <button class="link-button6">
+                    <h3><a href="https://dev-creativepick.pantheonsite.io/" target="_blank">WordPress project</a></h3>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!--About section-->
+    <section class="about">
+        <div class="about_container">
+            <h1 class="about_title">About</h1>
+            <div class="about_contant">
+                <div class="about_pic">
+                    <img src="assets/my_pic1.jpg" alt="my_pic">
+                </div>
+
+                <div class="about_text">
+                    <h3>Hello, I'm a Creative Web Developer</h3>
+                    <p>I'm a passionate and dedicated web developer with a strong focus on creating beautiful,<br> functional, and user-friendly websites. ,<br> Turning complex problems into simple, elegant solutions.</p>
+                    <p>My expertise includes HTML5, CSS3, JavaScript, and modern web frameworks. I'm always<br> eager to learn new technologies and stay up-to-date with the latest trends in web development.</p>
+
+                    <div class="skills">
+                        <h3 class="skill-title">My Skills</h3>
+                        <div class="skill_list">
+                            <span class="skill-tag">HTML5</span>
+                            <span class="skill-tag">CSS3</span>
+                            <span class="skill-tag">JavaScript</span>
+                            <span class="skill-tag">React Basics</span>
+                        </div>
+                    </div>
+                </div>
+                </div>
+        </div>
+    </section>
+
+    <div class="thired_container">
+        <h1 id="figma_text">Figma</h1>
+        <div class="thired_div">
+        <div class="figma_pic pic_one"><img src="assets/phone1.png"></div>
+        <div class="figma_pic pic_two"><img src="assets/phone2.png"></div>
+        <div class="figma_pic pic_three"><img src="assets/phone3.png"></div>
+        </div>
+
+    </div>
+    
+    <section class="contact-section" id="contact">
+        <h2>Get In Touch</h2>
+        <div class="container">
+            <form id="contactForm" class="contact-form">
+                <div class="form-group">
+                    <label for="name">Name *</label>
+                    <input type="text" id="name" name="name" placeholder="Enter your full name">
+                    <span class="error-message" id="nameError"></span>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email Address *</label>
+                    <input type="email" id="email" name="email" placeholder="Enter your email address">
+                    <span class="error-message" id="emailError"></span>
+                </div>
+                <div class="form-group">
+                    <label for="address">Address *</label>
+                    <input type="text" id="address" name="address" placeholder="Enter your address">
+                    <span class="error-message" id="addressError"></span>
+                </div>
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" name="phone" placeholder="Enter your phone number">
+                    <span class="error-message" id="phoneError"></span>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5" placeholder="Enter your message"></textarea>
+                    <span class="error-message" id="messageError"></span>
+                </div>
+                <button type="submit" class="submit-btn">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+
+    <footer>
+        <div class="footer_container">
+            <div class="footer_content">
+                <div class="section">
+                    <h1>About</h1>
+                    <p class="about_p">I'm a passionate web developer<br>dedicated to creating beautiful<br>and functional websites.</p>
+                </div>
+                <div class="section">
+                    <h1>Quick Link</h1>
+                    <ul>
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">About</a></li>
+                        <li><a href="#">Portfolio</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="section">
+                    <h1>Contack Info</h1>
+                    <p>Email: prabha0351c@gmail.com</p>
+                    <p>Address: 123 Main St, City</p>
+                    <p>Phone: (123) 456-7890</p>
+                    <p></p>
+                </div>
+                <div class="section">
+                    <h1>Folow Me</h1>
+                    <div class="social_media">
+                        <a href="#" class="social_media">Facebook</a>
+                        <a href="#" class="social_media">Twitter</a>
+                        <a href="#" class="social_media">instagrame</a>
+                        <a href="#" class="social_media">Linkdin</a>
+                    </div>
+                </div>
+            </div>
+            <div class="bottom">
+                <p>&copy; 2025 Your Website. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+    
+    
